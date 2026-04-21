@@ -15,7 +15,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 Markdown
-# 👋 안녕하세요, [이름]입니다!
+# 👋 안녕하세요, [이류빈]입니다!
 
 ### 🎓 About Me
 - 💻 현재 **AI/SW 계열**에서 공부 중인 학생입니다.
